@@ -1,0 +1,136 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+.main-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    background-color: #A1BC98;
+}
+
+.login-container {
+    width: 300px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff6b6b;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-container button:hover {
+    background-color: #ff3b3b;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background-color: #778873;
+    padding: 15px 0;
+}
+
+.nav-1 {
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: 0.3s;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.nav-1:hover {
+    background-color: white;
+    color: black;
+}
+
+footer {
+    background-color: #D2DCB6;
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+footer li {
+    margin: 0;
+    padding: 0;
+}
+
+footer li:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+.login-container input:hover {
+    box-shadow: 0 0 10px rgba(146, 147, 145, 0.8);
+    transition: 0.3s;
+}
+.link {
+    display: block;
+    margin: 10%;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.login-container a {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.link {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.link:hover {
+    color: #ff6b6b;
+    text-decoration: underline;
+    letter-spacing: 0.5px;
+}
