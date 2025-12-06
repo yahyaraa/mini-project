@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mini projet</title>
+    <link rel="stylesheet" href="drink.css">
+</head>
+<body>
+    <nav>
+        <div class="nav" >
+            <div > <a href="./index.html"class="nav-1">Home</a></div>
+            <div > <a href="mailto:yahyamezni2017@gmail.com" class="nav-1 ">Contact</a></div>
+            <div  > <a href="https://github.com/yahyaraa"class="nav-1">About us</a></div>
+            <div ><a href="login.html" class="nav-1">Login</a></div>
+        </div>
+    </nav>
+  <div class="container">
+    <div class="cont-1">
+        <img src="./New folder (8)/pizza/4saison.avif" alt="peporini" class="img">
+        <p><span style="color: red;text-decoration: underline;">Pizza Pepperoni</span></p>
+        <button>Order</button>
+    </div>
+    <div class="cont-1">
+        <img src="./New folder (8)/pizza/margaritta.avif" alt="margaritta" class="img">
+        <p><span style="color: red;text-decoration: underline;">Pizza Margaritta</span></p>
+        <button>Order</button>
+    </div>
+    <div class="cont-1">
+        <img src="./New folder (8)/pizza/peperoni.avif" alt="kwika" class="img">
+        <p><span style="color: red;text-decoration: underline;">Pizza kwika</span></p>
+        <button>Order</button>
+    </div>
+</div>
+<div class="container-2">
+    <div class="cont-2">
+        <img src="./New folder (8)/pizza/sea.avif" alt="sea" class="img">
+        <p><span style="color: red;text-decoration: underline;">Pizza Sea-Fruit</span></p>
+        <button>Explore</button>
+    </div>
+    <div class="cont-2">
+        <img src="./New folder (8)/pizza/vegitirian.avif" alt="vegitirian" class="img">
+        <p><span style="color: red;text-decoration: underline;">Pizza vegitirian</span></p>
+        <button>Explore</button>
+    </div>
+    <div class="cont-2">
+        <img src="./New folder (8)/pizza/shawerma.avif" alt="shawerma" class="img">
+        <p><span style="color: red;text-decoration: underline;">Pizza Shawerma</span></p>
+        <button>Explore</button>
+    </div>
+</div>
+<div class="order-container">
+    <h2>Order Your Drink</h2>
+    <form action="#" method="post">
+        <label for="first-name">Nom:</label>
+        <input type="text" id="first-name" name="first-name" placeholder="Your first name" required>
+
+        <label for="last-name">Prénom:</label>
+        <input type="text" id="last-name" name="last-name" placeholder="Your last name" required>
+
+        <label for="coming-date">Date of coming:</label>
+        <input type="date" id="coming-date" name="coming-date" required>
+
+        <label for="coming-time">Time:</label>
+        <input type="time" id="coming-time" name="coming-time" required>
+
+        <label for="drink">Select your drink:</label>
+        <select id="drink" name="drink" required>
+            <option value="">--Choose a pizza--</option>
+            <option value="cerise">Shawerma</option>
+            <option value="citronade">Pepperoni</option>
+            <option value="mango">Sea-Fruit</option>
+            <option value="fraise">vegitirian</option>
+            <option value="orange">Kwika</option>
+            <option value="pineapple">Margaritta</option>
+        </select>
+
+        <label><u>How do you want your order?</u></label>
+        <div class="options">
+            <input type="radio" id="eat-in" name="order-type" value="eat-in" required>
+            <label for="eat-in">Eat in the restaurant</label><br>
+
+            <input type="radio" id="take-away" name="order-type" value="take-away">
+            <label for="take-away">Take away</label><br>
+
+            <input type="radio" id="reserve" name="order-type" value="reserve">
+            <label for="reserve">Reserve a table</label>
+        </div>
+
+        <button type="submit" class="order">Submit Order</button>
+    </form>
+</div>
+
+<footer>
+        <ul>
+            <li class="">© 2025 </li>
+            <li class="">All rights are reserved</li>
+            <li class="">Yahya</li>
+        </ul>
+</footer>
+</body>
