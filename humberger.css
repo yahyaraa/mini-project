@@ -236,11 +236,13 @@ body {
     background-color: #ff6b6b;
     color: #fff;
     font-size: 16px;
-    cursor: pointer;
-    transition: background-color 0.3s, transform 0.2s;
 }
 
 .order:hover {
     background-color: #ff3b3b;
-    transform: translateY(-2px);
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+p{
+    cursor: pointer;
 }
